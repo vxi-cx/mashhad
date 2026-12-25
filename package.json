@@ -1,0 +1,1 @@
+{"description":"MASHHAD | مَشهَد — منصة أفلام ومسلسلات وسينما متعددة المستخدمين","engines":{"node":">=22.5"},"license":"MIT","main":"server.js","name":"mashhad","scripts":{"dev":"node --watch server.js","start":"node server.js"},"version":"1.0.0"}
